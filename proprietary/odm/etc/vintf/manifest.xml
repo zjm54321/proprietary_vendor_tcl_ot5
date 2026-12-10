@@ -1,0 +1,18 @@
+<!--
+    Input:
+        manifest_disable_soter.xml
+        manifest_mdt.xml
+-->
+<manifest version="5.0" type="device">
+    <hal format="aidl" override="true">
+        <name>vendor.sprd.hardware.soter</name>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.unisoc.hardware.radio.lite</name>
+        <interface>
+            <name>ILiteRadio</name>
+            <instance>liteservice2</instance>
+        </interface>
+        <fqname>ILiteRadio/liteservice2</fqname>
+    </hal>
+</manifest>

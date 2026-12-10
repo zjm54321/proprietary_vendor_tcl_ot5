@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?><!-- Copyright 2015 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<MediaCodecs>
+    <Decoders>
+        <MediaCodec name="c2.unisoc.avc.decoder.secure" type="video/avc" update="true">
+            <Limit name="measured-frame-rate-320x240" range="784-794" />
+            <Limit name="measured-frame-rate-720x480" range="333-343" />
+            <Limit name="measured-frame-rate-1280x720" range="228-238" />
+            <Limit name="measured-frame-rate-1920x1088" range="115-125" />
+            <Limit name="performance-point-1920x1080" range="60-60" />
+        </MediaCodec>
+        <MediaCodec name="c2.unisoc.hevc.decoder.secure" type="video/hevc" update="true">
+            <Limit name="measured-frame-rate-384x320" range="881-943" />
+            <Limit name="measured-frame-rate-640x384" range="632-642" />
+            <Limit name="measured-frame-rate-768x512" range="521-537" />
+            <Limit name="measured-frame-rate-1280x768" range="372-388" />
+            <Limit name="measured-frame-rate-1920x1088" range="220-232" />
+            <Limit name="performance-point-1920x1080" range="60-60" />
+        </MediaCodec>
+        <MediaCodec name="c2.unisoc.vp9.decoder.secure" type="video/x-vnd.on2.vp9" update="true">
+            <Limit name="measured-frame-rate-320x192" range="643-659" />
+            <Limit name="measured-frame-rate-640x384" range="428-451" />
+            <Limit name="measured-frame-rate-1280x768" range="206-217" />
+            <Limit name="measured-frame-rate-1920x1088" range="144-156" />
+            <Limit name="performance-point-1920x1080" range="60-60" />
+        </MediaCodec>
+    </Decoders>
+    <Encoders>
+        <MediaCodec name="c2.android.avc.encoder.secure" type="wfd/avc" update="true" variant="slow-cpu,!slow-cpu">
+            <Limit name="measured-frame-rate-320x240" range="260-320" />
+            <Limit name="measured-frame-rate-720x480" range="71-77" />
+            <Limit name="measured-frame-rate-1280x720" range="50-60" />
+            <Limit name="measured-frame-rate-1920x1080" range="26-30" />
+        </MediaCodec>
+    </Encoders>
+</MediaCodecs>
+

@@ -1,0 +1,301 @@
+{
+    "DataLicense": "LicenseRef-Unisoc-General-1.0",
+    "DataCopyright": "2022 Unisoc (Shanghai) Technologies Co., Ltd.",
+    "name": "Pipeline_Rear_Auto_Preview_Video",
+    "stream": "preview_video_stream",
+    "nodes": [
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode0"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode2"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode3"
+        },
+		{
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SourceNode4"
+        },
+        {
+            "type": "DummyNode",
+            "vendor": "SPRD",
+            "id": "SinkNode"
+        },
+        {
+            "type": "DeWarpingNode",
+            "vendor": "SPRD",
+            "id": "prev_video_DeWarping"
+        },
+        {
+            "type": "ModeRouterNode",
+            "vendor": "SPRD",
+            "id": "prev_video_ModeRouter"
+        },
+        {
+            "type": "FaceBeautyNode",
+            "vendor": "SPRD",
+            "id": "prev_video_FaceBeauty"
+        },
+        {
+            "type": "AISceneNode",
+            "vendor": "SPRD",
+            "id": "prev_AIScene"
+        },
+        {
+            "type": "FilterNode",
+            "vendor": "SPRD",
+            "id": "prev_video_Filter"
+        },
+        {
+            "type": "EISNode",
+            "vendor": "SPRD",
+            "id": "prev_EIS"
+        },
+        {
+            "type": "EISNode",
+            "vendor": "SPRD",
+            "id": "video_EIS"
+        },
+        {
+            "type": "AiDepthNode",
+            "vendor": "SPRD",
+            "id": "prev_AiDepth"
+        },
+        {
+            "type": "VideoBlurNode",
+            "vendor": "SPRD",
+            "id": "prev_VideoBlur"
+        },
+        {
+            "type": "VideoDrNode",
+            "vendor": "SPRD",
+            "id": "prev_video_VideoDr"
+        },
+        {
+            "type": "StreamDividerNode",
+            "vendor": "SPRD",
+            "id": "prev_video_stream_divider"
+        }
+    ],
+    "rootNodes": ["SourceNode0","SourceNode2","SourceNode4"],
+    "linkages": [
+        {
+            "from": {
+                "name": "SourceNode0",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "prev_video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode0",
+                "port": "stream_divider_out"
+            },
+            "to": {
+                "name": "prev_video_stream_divider",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode4",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "prev_video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode4",
+                "port": "stream_divider_out"
+            },
+            "to": {
+                "name": "prev_video_stream_divider",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode2",
+                "port": "result_out"
+            },
+            "to": {
+                "name": "prev_video_DeWarping",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "SourceNode2",
+                "port": "stream_divider_out"
+            },
+            "to": {
+                "name": "prev_video_stream_divider",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_DeWarping",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_video_ModeRouter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_ModeRouter",
+                "port": "normal"
+            },
+            "to": {
+                "name": "prev_video_FaceBeauty",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_FaceBeauty",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_AIScene",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_ModeRouter",
+                "port": "filter"
+            },
+            "to": {
+                "name": "prev_video_Filter",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_Filter",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_AIScene",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_ModeRouter",
+                "port": "eis"
+            },
+            "to": {
+                "name": "prev_AIScene",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_ModeRouter",
+                "port": "video_blur"
+            },
+            "to": {
+                "name": "prev_AiDepth",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_AiDepth",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_VideoBlur",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_VideoBlur",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_AIScene",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_AIScene",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_video_VideoDr",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_VideoDr",
+                "port": "out0"
+            },
+            "to": {
+                "name": "prev_video_stream_divider",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_stream_divider",
+                "port": "prev_out"
+            },
+            "to": {
+                "name": "prev_EIS",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_video_stream_divider",
+                "port": "video_out"
+            },
+            "to": {
+                "name": "video_EIS",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "prev_EIS",
+                "port": "out0"
+            },
+            "to": {
+                "name": "SinkNode",
+                "port": "in0"
+            }
+        },
+        {
+            "from": {
+                "name": "video_EIS",
+                "port": "out0"
+            },
+            "to": {
+                "name": "SinkNode",
+                "port": "in0"
+            }
+        }
+    ]
+}

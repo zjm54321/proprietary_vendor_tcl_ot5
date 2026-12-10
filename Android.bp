@@ -1,0 +1,84 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+android_app_import {
+    name: "BCamera",
+    apk: "apps/BCamera.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    product_specific: true,
+    overrides: ["Aperture", "Camera2"],
+}
+
+android_app_import {
+    name: "KernelSU-Next",
+    apk: "apps/KernelSU-Next.apk",
+    presigned: true,
+    preprocessed: true,
+    skip_preprocessed_apk_checks: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "UnisocIms",
+    apk: "ims/priv-app/ims/ims.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libimsbrd",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["ims/lib64/libimsbrd.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libn3am_jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["ims/lib64/libn3am_jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_binary {
+    name: "ims_bridged",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["ims/bin/ims_bridged"],
+        },
+    },
+    compile_multilib: "64",
+    init_rc: ["ims/etc/init/ims_bridged.rc"],
+}

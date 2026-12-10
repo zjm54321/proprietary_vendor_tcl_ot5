@@ -1,0 +1,54 @@
+  <root>
+	<!--sensor id 0:cxt-->
+      <CameraModuleCfg>
+        <SlotId>0</SlotId>
+        <SensorName>gc05a2_ot5_sega</SensorName>
+        <Facing>BACK</Facing>
+        <Orientation>90</Orientation>
+        <Resource_cost>55</Resource_cost>
+		 <OTP>
+            <E2prom>
+                <OtpName>gc05a2_common</OtpName>
+                <I2cAddr>0x6e</I2cAddr>
+                <E2promNum>0</E2promNum>
+                <E2promSize>8196</E2promSize>
+            </E2prom>
+        </OTP>
+        <TuningParameter>
+            <TuningName>gc05a2_main_ot5_sega</TuningName>
+        </TuningParameter>
+      </CameraModuleCfg>
+	<!--sensor id 0:cxt-->
+      <CameraModuleCfg>
+        <SlotId>0</SlotId>
+        <SensorName>sc500cs_ot5_cxt</SensorName>
+        <Facing>BACK</Facing>
+        <Orientation>90</Orientation>
+        <Resource_cost>55</Resource_cost>
+		<TuningParameter>
+            <TuningName>sc500cs_main_ot5_cxt</TuningName>
+        </TuningParameter>
+      </CameraModuleCfg>
+  <!--sensor id 1:sega-->
+      <CameraModuleCfg>
+        <SlotId>1</SlotId>
+        <SensorName>gc02m1_ot5_sega</SensorName>
+        <Facing>FRONT</Facing>
+        <Orientation>270</Orientation>
+        <Resource_cost>100</Resource_cost>
+        <TuningParameter>
+            <TuningName>gc02m1_front_ot5_sega</TuningName>
+        </TuningParameter>
+      </CameraModuleCfg>
+  <!--sensor id 1:cxt-->
+      <CameraModuleCfg>
+        <SlotId>1</SlotId>
+        <SensorName>c2599_ot5_cxt</SensorName>
+        <Facing>FRONT</Facing>
+        <Orientation>270</Orientation>
+        <Resource_cost>100</Resource_cost>
+		<TuningParameter>
+            <TuningName>c2599_front_ot5_cxt</TuningName>
+        </TuningParameter>
+      </CameraModuleCfg>
+ </root>

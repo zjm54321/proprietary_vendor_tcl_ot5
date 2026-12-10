@@ -1,0 +1,402 @@
+{
+    "DataLicense": "LicenseRef-Unisoc-General-1.0",
+    "DataCopyright": "2022 Unisoc (Shanghai) Technologies Co., Ltd.",
+    "name": "Pipeline_Linkage",
+    "Blocks": [
+        {
+            "Name": "ISP_BLK_BLC",
+            "Id": "0x4002",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.blc.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_RGB_GAIN",
+            "Id": "0x4007",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.rgb_gain.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_PPE_V1",
+            "Id": " 0x5073",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.ppe.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_ALSC",
+            "Id": " 0x402F",
+            "Fix": 1,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.lsc_v4.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "DCAM_BLK_BPC_V1",
+            "Id": "0x5054",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.bpc.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_NLM_V2",
+            "Id": "0x506F",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.nlm.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_IMBALANCE_V1",
+            "Id": "0x506E",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.imblance.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_CFA_V1",
+            "Id": "0x5059",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.cfa.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_CCE",
+            "Id": "0x4017",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.cce.bypass",
+            "Bit2Bit":0
+        },
+        {
+			"Name": "ISP_BLK_DCT",
+			"Id": "0x5088",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.dct.bypass",
+            "Bit2Bit":0
+		},
+        {
+            "Name": "ISP_BLK_YNR_V1",
+            "Id": "0x5060",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.ynr.bypass",
+            "Bit2Bit":0
+        },
+        {
+			"Name": "ISP_BLK_CNR_H",
+			"Id": "0x508B",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.cnr_h.bypass",
+            "Bit2Bit":0
+		},
+        {
+			"Name": "ISP_BLK_POST_CNR_H",
+			"Id": "0x508C",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.post_cnr_h.bypass",
+            "Bit2Bit":0
+		},
+        {
+            "Name": "ISP_BLK_UVDIV_V1",
+            "Id": "0x505A",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.uv_div.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_3DNR",
+            "Id": "0x505B",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.3dnr.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_RGB_LTM",
+            "Id": "0x506B",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.rgb_gtm.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_3DLUT",
+            "Id": "0x5089",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.3dlut.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_UV_CDN_V1",
+            "Id": "0x505E",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.uv_cdn.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_Y_GAMMC_V1",
+            "Id": "0x5075",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.ygamma.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_EE_V1",
+            "Id": "0x5061",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.edge.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_IIRCNR_YRANDOM",
+            "Id": "0x402B",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.yrandom.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_BCHS",
+            "Id": "0x5065",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.bchs.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_MFNR4",
+            "Id": "0x5090",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.mfnr_v4.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_YNRS",
+            "Id": "0x506C",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.ynrs.bypass",
+            "Bit2Bit":0
+        },
+        {
+            "Name": "ISP_BLK_CNR3",
+            "Id": "0x5076",
+            "Fix": 0,
+            "Bypass": 1,
+            "BypassProp": "persist.vendor.cam.pm.cnr3.bypass",
+            "Bit2Bit":0
+        }
+    ],
+    "rootBlocks": ["ISP_BLK_BLC"],
+    "linkages": [
+        {
+            "from": {
+                "Name": "ISP_BLK_BLC"
+            },
+            "to": {
+                "Name": "ISP_BLK_RGB_GAIN"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_RGB_GAIN"
+            },
+            "to": {
+                "Name": "ISP_BLK_PPE_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_PPE_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_ALSC"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_ALSC"
+            },
+            "to": {
+                "Name": "DCAM_BLK_BPC_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "DCAM_BLK_BPC_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_NLM_V2"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_NLM_V2"
+            },
+            "to": {
+                "Name": "ISP_BLK_IMBALANCE_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_IMBALANCE_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_CFA_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_CFA_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_CCE"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_CCE"
+            },
+            "to": {
+                "Name": "ISP_BLK_DCT"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_DCT"
+            },
+            "to": {
+                "Name": "ISP_BLK_YNR_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_YNR_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_CNR_H"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_CNR_H"
+            },
+            "to": {
+                "Name": "ISP_BLK_POST_CNR_H"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_POST_CNR_H"
+            },
+            "to": {
+                "Name": "ISP_BLK_UVDIV_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_UVDIV_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_3DNR"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_3DNR"
+            },
+            "to": {
+                "Name": "ISP_BLK_RGB_LTM"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_RGB_LTM"
+            },
+            "to": {
+                "Name": "ISP_BLK_3DLUT"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_3DLUT"
+            },
+            "to": {
+                "Name": "ISP_BLK_UV_CDN_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_UV_CDN_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_Y_GAMMC_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_Y_GAMMC_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_EE_V1"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_EE_V1"
+            },
+            "to": {
+                "Name": "ISP_BLK_IIRCNR_YRANDOM"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_IIRCNR_YRANDOM"
+            },
+            "to": {
+                "Name": "ISP_BLK_BCHS"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_BCHS"
+            },
+            "to": {
+                "Name": "ISP_BLK_MFNR4"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_MFNR4"
+            },
+            "to": {
+                "Name": "ISP_BLK_YNRS"
+            }
+        },
+        {
+            "from": {
+                "Name": "ISP_BLK_YNRS"
+            },
+            "to": {
+                "Name": "ISP_BLK_CNR3"
+            }
+        }
+    ]
+}

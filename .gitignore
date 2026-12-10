@@ -1,0 +1,5 @@
+# Generated images & private signing keys must NEVER be committed
+prebuilt/
+keys/
+*.pk8
+*.pem
