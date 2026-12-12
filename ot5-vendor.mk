@@ -1,15 +1,14 @@
-#
-# Copyright (C) 2026 The LineageOS Project
-#
+# SPDX-FileCopyrightText: 2026 TCL T508N (ot5) LineageOS Contributors
 # SPDX-License-Identifier: Apache-2.0
-#
 
 PRODUCT_SOONG_NAMESPACES += \
     vendor/tcl/ot5
 
 PRODUCT_PACKAGES += \
     BCamera \
-    KernelSU-Next \
+    KernelSU-Next-preload \
+    SogouInput \
+    TraditionalT9 \
     UnisocIms \
     ims_bridged \
     libimsbrd \

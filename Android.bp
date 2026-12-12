@@ -1,11 +1,7 @@
-//
-// Copyright (C) 2026 The LineageOS Project
-//
+// SPDX-FileCopyrightText: 2026 TCL T508N (ot5) LineageOS Contributors
 // SPDX-License-Identifier: Apache-2.0
-//
 
-soong_namespace {
-}
+soong_namespace {}
 
 android_app_import {
     name: "BCamera",
@@ -15,15 +11,31 @@ android_app_import {
     privileged: true,
     product_specific: true,
     overrides: ["Aperture", "Camera2"],
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+
+android_app_import {
+    name: "SogouInput",
+    apk: "apps/SogouInput.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
 }
 
 android_app_import {
-    name: "KernelSU-Next",
-    apk: "apps/KernelSU-Next.apk",
-    presigned: true,
-    preprocessed: true,
-    skip_preprocessed_apk_checks: true,
+    name: "TraditionalT9",
+    apk: "apps/TraditionalT9.apk",
+    default_dev_cert: true,
     product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
 }
 
 android_app_import {
@@ -37,48 +49,35 @@ android_app_import {
     },
 }
 
+cc_prebuilt_binary {
+    name: "ims_bridged",
+    srcs: ["ims/bin/ims_bridged"],
+    system_ext_specific: true,
+    init_rc: ["ims/etc/init/ims_bridged.rc"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
 cc_prebuilt_library_shared {
     name: "libimsbrd",
+    srcs: ["ims/lib64/libimsbrd.so"],
     system_ext_specific: true,
+    strip: { none: true },
     check_elf_files: false,
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: ["ims/lib64/libimsbrd.so"],
-        },
-    },
-    compile_multilib: "64",
 }
 
 cc_prebuilt_library_shared {
     name: "libn3am_jni",
+    srcs: ["ims/lib64/libn3am_jni.so"],
     system_ext_specific: true,
+    strip: { none: true },
     check_elf_files: false,
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: ["ims/lib64/libn3am_jni.so"],
-        },
-    },
-    compile_multilib: "64",
 }
 
-cc_prebuilt_binary {
-    name: "ims_bridged",
-    system_ext_specific: true,
-    check_elf_files: false,
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: ["ims/bin/ims_bridged"],
-        },
-    },
-    compile_multilib: "64",
-    init_rc: ["ims/etc/init/ims_bridged.rc"],
+prebuilt_etc {
+    name: "KernelSU-Next-preload",
+    src: "apps/KernelSU-Next.apk",
+    sub_dir: "preload",
+    filename: "KernelSU-Next.apk",
+    product_specific: true,
 }
