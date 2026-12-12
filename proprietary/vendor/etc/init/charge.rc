@@ -22,8 +22,9 @@ on property:ro.debuggable=1
 on charger
     trigger charger-apexd
     trigger charger-fs
-    wait_for_prop vendor.all.modules.ready 1
-    start vendor.charge
+    # Intentionally launch AOSP/LineageOS /system/bin/charger; stock /vendor/bin/charge
+    # is incompatible with Linux 5.15 FGU and stayed stuck at 0%.
+    class_start charger
     class_start thermal
     class_start charged_server
 

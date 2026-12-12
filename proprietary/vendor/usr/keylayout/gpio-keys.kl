@@ -1,7 +1,6 @@
+# Side & rear hardware keys for TCL T508N (OT5)
 key 114     VOLUME_DOWN     WAKE
 key 115     VOLUME_UP       WAKE
 key 116     POWER           WAKE
-key 212     CAMERA          WAKE
-key 0x210   FOCUS           WAKE
-
-key 148     SOS             WAKE
+# Rear dedicated SOS key (scancode 148 -> standard AOSP ASSIST, remappable in KeypadParts)
+key 148     ASSIST          WAKE

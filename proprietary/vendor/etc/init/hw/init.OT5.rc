@@ -26,7 +26,9 @@ on boot
 #UNISOC: Support aging test charging limit function
     chown system system /sys/class/power_supply/battery/charger.0/stop_charge
     chmod 0664 /sys/class/power_supply/battery/charger.0/stop_charge
+    chown system system /sys/class/leds/torch/brightness
     chmod 0666 /sys/class/leds/torch/brightness
+    chown system system /sys/class/leds/keyboard-backlight/brightness
     chmod 0666 /sys/class/leds/keyboard-backlight/brightness
 
 on early-init

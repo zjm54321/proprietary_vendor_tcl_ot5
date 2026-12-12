@@ -136,9 +136,6 @@
 /odm/etc/selinux/odm_property_contexts|0|0|644|u:object_r:property_contexts_file:s0
 /odm/etc/selinux/odm_seapp_contexts|0|0|644|u:object_r:seapp_contexts_file:s0
 /odm/etc/selinux/odm_sepolicy.cil|0|0|644|u:object_r:sepolicy_file:s0
-/odm/etc/selinux/precompiled_sepolicy|0|0|644|u:object_r:sepolicy_file:s0
-/odm/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256|0|0|644|u:object_r:vendor_configs_file:s0
-/odm/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256|0|0|644|u:object_r:vendor_configs_file:s0
 /odm/etc/sensor_config.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /odm/etc/unipnp|0|0|755|u:object_r:vendor_configs_file:s0
 /odm/etc/unipnp/UniFeature.xml|0|0|644|u:object_r:vendor_configs_file:s0
@@ -174,7 +171,6 @@
 /odm/lib|0|0|755|u:object_r:vendor_file:s0
 /odm/lib/hw|0|0|755|u:object_r:vendor_hal_file:s0
 /odm/lib/hw/camera.ums9620.so|0|0|644|u:object_r:vendor_file:s0
-/odm/lib/hw/microarray.fingerprint.default.so|0|0|644|u:object_r:vendor_file:s0
 /odm/lib/libBokeh2Frames.so|0|0|644|u:object_r:same_process_hal_file:s0
 /odm/lib/libDefog.so|0|0|644|u:object_r:same_process_hal_file:s0
 /odm/lib/libDualCam_OnliCalib.so|0|0|644|u:object_r:vendor_file:s0
@@ -463,7 +459,6 @@
 /odm/lib64|0|0|755|u:object_r:vendor_file:s0
 /odm/lib64/hw|0|0|755|u:object_r:vendor_hal_file:s0
 /odm/lib64/hw/camera.ums9620.so|0|0|644|u:object_r:vendor_file:s0
-/odm/lib64/hw/microarray.fingerprint.default.so|0|0|644|u:object_r:vendor_file:s0
 /odm/lib64/libBokeh2Frames.so|0|0|644|u:object_r:same_process_hal_file:s0
 /odm/lib64/libDefog.so|0|0|644|u:object_r:same_process_hal_file:s0
 /odm/lib64/libDualCam_OnliCalib.so|0|0|644|u:object_r:vendor_file:s0

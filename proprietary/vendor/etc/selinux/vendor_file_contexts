@@ -496,3 +496,6 @@
 /vendor/bin/hw/android\.hardware\.media\.c2@1\.1-unisoc-service      u:object_r:hal_codec2_unisoc_exec:s0
 /vendor/bin/hw/vendor\.sprd\.hardware\.biometrics\.face-service u:object_r:hal_face_default_exec:s0
 /vendor/bin/hw/android\.hardware\.keymaster@4\.0-strongbox-service u:object_r:hal_keymaster_default_exec:s0
+/dev/ion u:object_r:ion_device:s0
+/sys/devices/platform/torch-leds/leds/torch/brightness u:object_r:sysfs_fih:s0
+/sys/devices/platform/soc/soc:aon/64400000.spi/spi_master/spi4/spi4.0/64400000.spi:pmic@0:led-controller@2388/leds/keyboard-backlight/brightness u:object_r:sysfs_fih:s0

@@ -90,7 +90,6 @@
 /vendor/bin/hostname|0|2000|755|u:object_r:vendor_toolbox_exec:s0
 /vendor/bin/hw|0|2000|751|u:object_r:vendor_file:s0
 /vendor/bin/hw/android.hardware.audio.service|0|2000|755|u:object_r:hal_audio_default_exec:s0
-/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service|0|2000|755|u:object_r:hal_fingerprint_default_exec:s0
 /vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc|0|2000|755|u:object_r:hal_bluetooth_default_exec:s0
 /vendor/bin/hw/android.hardware.camera.provider@2.4-service|0|2000|755|u:object_r:hal_camera_default_exec:s0
 /vendor/bin/hw/android.hardware.cas@1.2-service|0|2000|755|u:object_r:hal_cas_default_exec:s0
@@ -115,7 +114,6 @@
 /vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service|0|2000|755|u:object_r:hal_connmgr_default_exec:s0
 /vendor/bin/hw/vendor.sprd.hardware.cplog_svc-service|0|2000|755|u:object_r:hal_cplog_svcaidl_default_exec:s0
 /vendor/bin/hw/vendor.sprd.hardware.enhance-service|0|2000|755|u:object_r:hal_enhanceaidl_default_exec:s0
-/vendor/bin/hw/vendor.sprd.hardware.fingerprintmmi-service|0|2000|755|u:object_r:hal_fingerprintmmiaidl_default_exec:s0
 /vendor/bin/hw/vendor.sprd.hardware.gnss@2.2-service|0|2000|755|u:object_r:hal_gnss_ext_default_exec:s0
 /vendor/bin/hw/vendor.sprd.hardware.lights-service|0|2000|755|u:object_r:hal_light_default_exec:s0
 /vendor/bin/hw/vendor.sprd.hardware.log-service|0|2000|755|u:object_r:hal_logaidl_default_exec:s0
@@ -437,7 +435,6 @@
 /vendor/etc/imsUserAgent.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init|0|2000|755|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/android.hardware.audio.service.rc|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/android.hardware.camera.provider@2.4-service.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/android.hardware.cas@1.2-service.rc|0|0|644|u:object_r:vendor_configs_file:s0
@@ -463,7 +460,6 @@
 /vendor/etc/init/dcxsrv.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/engpc.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/enhance-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/init/face-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/hostapd.android.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/hw|0|2000|755|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/hw/init.OT5.rc|0|0|644|u:object_r:vendor_configs_file:s0
@@ -509,7 +505,6 @@
 /vendor/etc/init/trusty-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/tsupplicant.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/unisoc.rild.rc|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/init/vendor-fingerprintmmi-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/vendor-oemlock-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/vendor-power-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/init/vendor.log-default.rc|0|0|644|u:object_r:vendor_configs_file:s0
@@ -568,10 +563,8 @@
 /vendor/etc/parameter-framework/Structure/Policy/audio_PolicySubsystem.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/passwd|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions|0|2000|755|u:object_r:vendor_configs_file:s0
-/vendor/etc/permissions/android.hardware.biometrics.face.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions/android.hardware.bluetooth_le.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions/android.hardware.broadcastradio.xml|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/permissions/android.hardware.fingerprint.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions/android.hardware.hardware_keystore.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions/android.hardware.keystore.app_attest_key.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/permissions/android.hardware.location.gps.xml|0|0|644|u:object_r:vendor_configs_file:s0
@@ -877,7 +870,6 @@
 /vendor/etc/vintf|0|2000|755|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/compatibility_matrix.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest|0|2000|755|u:object_r:vendor_configs_file:s0
-/vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml|0|0|644|u:object_r:vendor_configs_file:s0
@@ -892,7 +884,6 @@
 /vendor/etc/vintf/manifest/bluetooth_audio.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/cplog_svc-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/enhance-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/vintf/manifest/face-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/lights.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/manifest_dualsim.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml|0|0|644|u:object_r:vendor_configs_file:s0
@@ -902,7 +893,6 @@
 /vendor/etc/vintf/manifest/rebootescrow-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/soter_default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/trusty-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
-/vendor/etc/vintf/manifest/vendor-fingerprintmmi-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/vendor-log-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/vendor-oemlock-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
 /vendor/etc/vintf/manifest/vendor-power-default.xml|0|0|644|u:object_r:vendor_configs_file:s0
@@ -2684,7 +2674,6 @@
 /vendor/lib/libsprdaudiohal@7.0.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib/libsprdaudiohal_deathhandlerv7.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib/libsprdaudiohalv7.so|0|0|644|u:object_r:vendor_file:s0
-/vendor/lib/libsprdfaceid.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib/libstagefright_amrnb_common.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib/libstagefright_bufferpool@2.0.1.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib/libstagefright_enc_common.so|0|0|644|u:object_r:vendor_file:s0
@@ -2846,7 +2835,6 @@
 /vendor/lib64/android.hardware.audio@7.1.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/android.hardware.biometrics.common-V2-ndk.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/android.hardware.biometrics.face-V2-ndk.so|0|0|644|u:object_r:vendor_file:s0
-/vendor/lib64/android.hardware.biometrics.fingerprint@2.1.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/android.hardware.bluetooth.audio-impl.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/android.hardware.bluetooth.audio@2.0.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/android.hardware.bluetooth.audio@2.1.so|0|0|644|u:object_r:vendor_file:s0
@@ -3068,7 +3056,6 @@
 /vendor/lib64/libsprdaudiohal@7.0.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/libsprdaudiohal_deathhandlerv7.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/libsprdaudiohalv7.so|0|0|644|u:object_r:vendor_file:s0
-/vendor/lib64/libsprdfaceid.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/libstagefright_bufferpool@2.0.1.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/libstagefrighthw.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/libsupl.so|0|0|644|u:object_r:vendor_file:s0
@@ -3126,7 +3113,6 @@
 /vendor/lib64/vendor.sprd.hardware.cplog_svc@1.0.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/vendor.sprd.hardware.enhance-V1-ndk.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/vendor.sprd.hardware.face-V1-ndk.so|0|0|644|u:object_r:vendor_file:s0
-/vendor/lib64/vendor.sprd.hardware.fingerprintmmi-V1-ndk.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/vendor.sprd.hardware.gnss@1.0.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/vendor.sprd.hardware.log-V1-ndk.so|0|0|644|u:object_r:vendor_file:s0
 /vendor/lib64/vendor.sprd.hardware.network-V1-ndk.so|0|0|644|u:object_r:vendor_file:s0
@@ -3183,3 +3169,4 @@
 /vendor/usr/keylayout|0|2000|755|u:object_r:vendor_file:s0
 /vendor/usr/keylayout/adaptive_ts.kl|0|0|644|u:object_r:vendor_keylayout_file:s0
 /vendor/usr/keylayout/gpio-keys.kl|0|0|644|u:object_r:vendor_keylayout_file:s0
+/vendor/usr/keylayout/sprd-keypad.kl|0|0|0644|u:object_r:vendor_keylayout_file:s0

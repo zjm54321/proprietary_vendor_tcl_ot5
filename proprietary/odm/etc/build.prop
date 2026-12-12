@@ -4,7 +4,7 @@
 ####################################
 ro.product.odm.brand=TCL
 ro.product.odm.device=OT5
-ro.product.odm.manufacturer=FIH
+ro.product.odm.manufacturer=TCL
 ro.product.odm.model=T508N
 ro.product.odm.name=OT5_CM_FIH
 ro.odm.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
@@ -64,7 +64,7 @@ persist.vendor.cam.fast.thumb=11111
 persist.vendor.cam.shot2shot.enable=11
 persist.vendor.cam.slowmotion.960fps.enable=1
 persist.vendor.cam.autovideoblur.enable=1
-ro.sf.lcd_density=120
+ro.sf.lcd_density=160
 ro.recovery.ui.dropscreen=1
 ro.recovery.ui.margin_height=45
 ro.odm.drm.video.max.width=1920

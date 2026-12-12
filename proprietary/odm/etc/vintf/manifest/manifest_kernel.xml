@@ -3,5 +3,5 @@
     SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
     SPD-License-Identifier: LicenseRef-Unisoc-General-1.0
 -->
-    <kernel target-level="6" />
+    <kernel target-level="7" />
 </manifest>
