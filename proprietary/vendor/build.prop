@@ -370,6 +370,6 @@ persist.bluetooth.a2dp_offload.cap=sbc
 persist.bluetooth.a2dp_offload.switch=false
 persist.bluetooth.a2dp_offload.aidl_flag=aidl
 ro.bluetooth.a2dp_offload.supported=true
-persist.sys.usb.config=adb
+persist.sys.usb.config=none
 sys.usb.allport=0
 # end of file
