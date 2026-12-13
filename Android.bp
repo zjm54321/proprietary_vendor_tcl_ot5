@@ -81,3 +81,35 @@ prebuilt_etc {
     filename: "KernelSU-Next.apk",
     product_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libavatar_lite",
+    srcs: ["ims/lib64/libavatar_lite.so"],
+    system_ext_specific: true,
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAVRTTManager",
+    srcs: ["ims/lib64/libAVRTTManager.so"],
+    system_ext_specific: true,
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmme_jrtc",
+    srcs: ["ims/lib64/libmme_jrtc.so"],
+    system_ext_specific: true,
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvideo_call_engine_jni",
+    srcs: ["ims/lib64/libvideo_call_engine_jni.so"],
+    system_ext_specific: true,
+    strip: { none: true },
+    check_elf_files: false,
+}

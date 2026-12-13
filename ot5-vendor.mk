@@ -11,8 +11,12 @@ PRODUCT_PACKAGES += \
     TraditionalT9 \
     UnisocIms \
     ims_bridged \
+    libAVRTTManager \
+    libavatar_lite \
     libimsbrd \
-    libn3am_jni
+    libmme_jrtc \
+    libn3am_jni \
+    libvideo_call_engine_jni
 
 PRODUCT_COPY_FILES += \
     vendor/tcl/ot5/etc/permissions/privapp-permissions-bcamera.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-bcamera.xml \
