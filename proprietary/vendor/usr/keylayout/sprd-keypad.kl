@@ -18,6 +18,6 @@ key 105     DPAD_LEFT       WAKE
 key 106     DPAD_RIGHT      WAKE
 key 28      DPAD_CENTER     WAKE
 
-key 139     MENU            WAKE
-key 158     BACK            WAKE
+key 139     BACK            WAKE
+key 158     MENU            WAKE
 key 169     CALL            WAKE
